@@ -1,4 +1,3 @@
-
 <h1 align="center">Amir Mashmoli</h1>
 
 <p align="center">
@@ -69,19 +68,43 @@ business requirements into maintainable digital products.
 - Web performance and technical SEO
 - Automated testing and software quality
 
+---
+
 ## Selected Projects
 
-### CommerceCore
+### CommerceCore V2
 
-A centralized commerce management platform designed to manage
-multiple e-commerce stores through a unified architecture.
+A full-stack, centralized commerce management platform
+designed to manage multiple e-commerce stores through
+a unified architecture.
+
+**Core Features**
 
 - Centralized product and inventory management
 - Multi-store pricing policies
-- Product publication and synchronization
-- Administrative interfaces
+- Automated product publication and synchronization
+- Customer and order management
+- Centralized media management
+- Role-based administrative interfaces
 - External API integrations
 - Automated integration and end-to-end testing
+
+**Technology Stack**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+[![Explore Live Demo](https://img.shields.io/badge/Explore_Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://commerce-core-v2-puce.vercel.app)
+
+*Interactive portfolio demo with simulated data.
+No credentials required. No connection to production systems.*
+
+---
 
 ### DigiCod
 
@@ -93,6 +116,8 @@ management and modern business workflows.
 - Role-based access control
 - Structured service catalog
 - Database-driven business operations
+
+---
 
 ## Engineering Principles
 
